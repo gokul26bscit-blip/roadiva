@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+tsconfig.app.tsbuildinfo
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+
+# Android local machine paths & Gradle caches
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/capacitor-cordova-android-plugins/build/
+android/.idea/
+*.iml
+
+# Note: Roadiva.apk and public/downloads/roadiva.apk are intentionally kept tracked
+# so the project demo APK can be downloaded straight from the repository.
